@@ -1,13 +1,13 @@
 {
     "##": "Maifest based on github.com/gigberg/localbucket/blob/main/bucket/clink-gizmos.json",
-    "version": "0.2026.11.09",
+    "version": "0.2026.12.16",
     "homepage": "https://github.com/chrisant996/clink-gizmos",
     "description": "A library of Lua scripts for use with Clink",
     "license": "MIT",
     "depends": "clink",
-    "url": "https://github.com/chrisant996/clink-gizmos/archive/7f324645b96f43ce2e7d6ef9d447f7ce6fda4d58.zip",
-    "hash": "7ff35ae23ee9b2b6f90139df84dee631e6f8d74917fc7c336bb764d9bb2c9c06",
-    "extract_dir": "clink-gizmos-7f324645b96f43ce2e7d6ef9d447f7ce6fda4d58",
+    "url": "https://github.com/chrisant996/clink-gizmos/archive/d2f8d4893e8e70c766c053118b78cc3245918855.zip",
+    "hash": "648313e84d4707979118f7280f26faf78b343c7e984e731b17c5f533b105691e",
+    "extract_dir": "clink-gizmos-d2f8d4893e8e70c766c053118b78cc3245918855",
     "installer": {
         "script": [
             "$luapath = Join-Path (Split-Path -Path \"$dir\" -Parent) \"current\"",
