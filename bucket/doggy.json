@@ -1,14 +1,14 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/scoop/refs/heads/master/schema.json",
-    "version": "0.51.1-3",
+    "version": "0.51.1-4",
     "description": "doggy: an unofficial AI port of the kitty terminal to Windows",
     "homepage": "https://github.com/iliqiliev/doggy",
     "license": "GPL-3.0-only",
     "notes": "The programs keep the kitty names: kitty.exe, kitten.exe and the config in ~/.config/kitty.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/iliqiliev/doggy/releases/download/windows-v0.51.1-3/doggy-0.51.1-3-windows-x64.zip",
-            "hash": "9505744774e4c2b80c72c6a0b5d3e30b5dfec51b5a596fa354febebd25872092"
+            "url": "https://github.com/iliqiliev/doggy/releases/download/windows-v0.51.1-4/doggy-0.51.1-4-windows-x64.zip",
+            "hash": "9573f0abaa80e819bd2064646755b412243bbc1f0b7b360a7d41ee76f8df3db0"
         }
     },
     "extract_dir": "kitty",
